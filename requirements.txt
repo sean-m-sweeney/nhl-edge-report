@@ -1,5 +1,5 @@
-fastapi==0.168.3
+fastapi==0.168.5
 uvicorn[standard]==0.58.0
 pydantic==2.14.4
-nhl-api-py==3.8.0
+nhl-api-py==3.9.1
 httpx==0.29.0
